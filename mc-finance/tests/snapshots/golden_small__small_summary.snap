@@ -1,0 +1,9 @@
+---
+source: mc-finance/tests/golden_small.rs
+expression: payload
+---
+{
+  "breach_probability": 0.0,
+  "cash_cvar_5": "0.00",
+  "runway_p50": 10.0
+}

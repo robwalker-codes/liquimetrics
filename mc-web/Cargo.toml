@@ -1,0 +1,21 @@
+[package]
+name = "mc-web"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+mc-finance = { path = "../mc-finance" }
+wasm-bindgen.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+js-sys.workspace = true
+wasm-bindgen-futures.workspace = true
+wee_alloc = { version = "0.4", optional = true }
+
+[features]
+default = []
+console = []

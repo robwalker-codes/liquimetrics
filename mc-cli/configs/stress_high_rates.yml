@@ -1,0 +1,30 @@
+horizon_days: 90
+n_paths: 512
+seed: 99
+calendar:
+  start: 2024-04-01
+  weekends_are_business_days: false
+  holidays: []
+initial_cash: "500000.00"
+credit_line:
+  limit: "400000.00"
+  rate_pa: 0.14
+  commitment_fee_pa: 0.02
+  repay_policy: surplus_sweep
+covenants: []
+revenue_model:
+  type: student_t_ar
+  df: 6.0
+  phi: 0.3
+  scale: 0.25
+  seasonality:
+    monthly_factors: [1.0, 1.01, 1.03, 1.05, 1.02, 0.98, 0.95, 0.92, 0.94, 0.99, 1.02, 1.05]
+expense_model:
+  fixed_monthly: ["180000.00"]
+  variable_rate_of_revenue: 0.38
+  lumpy: []
+  indexation_cpi_pa: 0.04
+dependencies: null
+regime_switching: null
+variance_reduction: null
+threads: auto
